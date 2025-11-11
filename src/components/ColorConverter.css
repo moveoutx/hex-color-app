@@ -1,0 +1,46 @@
+.converter-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: background-color 0.3s ease;
+}
+
+.converter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hex-input {
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+}
+
+.hex-input:focus {
+    border-color: #007bff;
+}
+
+.rgb-output {
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    text-align: center;
+    background: #f8f9fa;
+    min-height: 20px;
+}
+
+.rgb-output.error {
+    color: #dc3545;
+    border-color: #dc3545;
+    background: #f8d7da;
+}
